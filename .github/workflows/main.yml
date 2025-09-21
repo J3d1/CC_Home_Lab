@@ -1,0 +1,12 @@
+name: Test ARC Runners
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: arc-runner-set  # This tells GitHub to use your self-hosted runners.
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+      - name: Run a script
+        run: echo "Hello from ARC Runner!"
